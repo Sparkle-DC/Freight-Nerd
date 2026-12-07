@@ -10,6 +10,7 @@ The site is designed to run entirely in the browser. There is no backend, no acc
 - Freight Class & Density Calculator
 - DIM Weight Calculator
 - Pallet Calculator
+- FCL vs LCL Calculator
 - Container Loading Optimizer
 - Packing List Generator
 - Rate Per Mile Calculator

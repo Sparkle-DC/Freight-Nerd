@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <meta name="robots" content="noindex, follow">
+ <title>FCL vs LCL Calculator (embed) | FreightNerd</title>
+ <link rel="stylesheet" href="../assets/style.css">
+ <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" media="print" onload="this.media='all'">
+ <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer"></noscript>
+ <style>html, body { background: transparent; } body { font-family: 'Inter', system-ui, sans-serif; } .calculator-card { box-shadow: 0 10px 30px -12px rgb(0 0 0 / 0.15); } @media print { .calculator-card { box-shadow: none; } }</style>
+ <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+ <!-- Google tag (gtag.js) — page_location keeps ?ref=... so embed traffic can be split by site -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-VKNZK0FBDK"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-VKNZK0FBDK', { embed_ref: new URLSearchParams(location.search).get('ref') || 'unknown' });
+</script>
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+ <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+ <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'">
+ <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"></noscript>
+</head>
+<body class="text-gray-900">
+<div class="p-1 sm:p-2">
+ <div id="fcl-lcl-app" data-mode="embed"></div>
+ <p class="mt-4 text-center text-xs text-gray-500 print:hidden">Powered by <a href="https://freightnerd.com/?utm_source=embed&amp;utm_medium=referral" target="_blank" rel="noopener" class="font-semibold text-emerald-600 hover:text-emerald-700">FreightNerd</a> · <a href="https://freightnerd.com/tools/fcl-vs-lcl-calculator?utm_source=embed&amp;utm_medium=referral" target="_blank" rel="noopener" class="underline hover:text-emerald-700">Open full tool ↗</a></p>
+</div>
+<script src="../assets/fcl-lcl.js"></script>
+<script>
+// Tell the parent page how tall we are, so the iframe never needs its own scrollbar.
+(function () {
+  if (window.parent === window) return;
+  var last = 0;
+  function send() {
+    var h = Math.ceil(document.body.getBoundingClientRect().height); // body, not <html>, so the frame can also shrink
+    if (h !== last) { last = h; window.parent.postMessage({ type: 'freightnerd:resize', id: 'fcl-vs-lcl', height: h }, '*'); }
+  }
+  if ('ResizeObserver' in window) new ResizeObserver(send).observe(document.body);
+  window.addEventListener('load', send);
+  document.addEventListener('toggle', send, true);
+  send();
+})();
+</script>
+</body>
+</html>

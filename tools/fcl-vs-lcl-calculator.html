@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+ <meta name="description" content="Free FCL vs LCL calculator. Enter your cargo and your own quotes to compare all-in costs, find your break-even CBM, and see whether to ship LCL or a full container.">
+ <title>FCL vs LCL Calculator: Break-Even CBM & Cost Comparison | FreightNerd</title>
+ <link rel="canonical" href="https://freightnerd.com/tools/fcl-vs-lcl-calculator">
+ <meta property="og:title" content="FCL vs LCL Calculator: Break-Even CBM & Cost Comparison | FreightNerd">
+ <meta property="og:description" content="Compare LCL and FCL all-in costs with your own quotes. Revenue tons, the 1 CBM minimum, break-even volume and a risk check.">
+ <meta property="og:url" content="https://freightnerd.com/tools/fcl-vs-lcl-calculator">
+ <meta property="og:type" content="website">
+ <meta property="og:image" content="https://freightnerd.com/assets/og/fcl-vs-lcl-calculator.jpg">
+ <meta property="og:image:width" content="1200">
+ <meta property="og:image:height" content="630">
+ <meta property="og:image:alt" content="FCL vs LCL Calculator: compare all-in costs and find your break-even CBM">
+ <meta property="og:site_name" content="FreightNerd">
+ <meta name="twitter:card" content="summary_large_image">
+ <meta name="twitter:image" content="https://freightnerd.com/assets/og/fcl-vs-lcl-calculator.jpg">
+ <meta name="twitter:title" content="FCL vs LCL Calculator: Break-Even CBM & Cost Comparison | FreightNerd">
+ <meta name="twitter:description" content="Compare LCL and FCL all-in costs with your own quotes. Revenue tons, the 1 CBM minimum, break-even volume and a risk check.">
+ <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","@id":"https://freightnerd.com/tools/fcl-vs-lcl-calculator#app","name":"FCL vs LCL Calculator","url":"https://freightnerd.com/tools/fcl-vs-lcl-calculator","description":"Compare LCL and FCL all-in ocean freight costs with your own quotes, find the break-even CBM and check shipment risks.","applicationCategory":"BusinessApplication","operatingSystem":"All","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"dateModified":"2026-12-08","image":"https://freightnerd.com/assets/og/fcl-vs-lcl-calculator.jpg","publisher":{"@type":"Organization","name":"FreightNerd","url":"https://freightnerd.com/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://freightnerd.com/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://freightnerd.com/tools"},{"@type":"ListItem","position":3,"name":"FCL vs LCL Calculator","item":"https://freightnerd.com/tools/fcl-vs-lcl-calculator"}]},{"@type":"VideoObject","name":"FCL vs LCL: When Shipping a Full Container Is Actually Cheaper","description":"How LCL is really billed, why you compare all-in quotes, where the FCL vs LCL break-even sits, and the risks that matter as much as price.","thumbnailUrl":["https://i.ytimg.com/vi/m3iIolF-yx0/maxresdefault.jpg","https://i.ytimg.com/vi/m3iIolF-yx0/hqdefault.jpg"],"uploadDate":"2026-12-07T10:40:41-08:00","duration":"PT6M11S","embedUrl":"https://www.youtube.com/embed/m3iIolF-yx0","url":"https://www.youtube.com/watch?v=m3iIolF-yx0","publisher":{"@type":"Organization","name":"Daily Logistics","url":"https://www.youtube.com/@DailyLogistics"}}]}</script>
+
+ <link rel="stylesheet" href="../assets/style.css">
+ <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" media="print" onload="this.media='all'">
+ <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer"></noscript>
+ <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the difference between FCL and LCL?","acceptedAnswer":{"@type":"Answer","text":"FCL (full container load) means you book a whole container. LCL (less than container load) means your cargo shares a container with other shippers, and you pay only for the space or weight you use."}},{"@type":"Question","name":"How is LCL freight charged?","acceptedAnswer":{"@type":"Answer","text":"Per revenue ton, also called W/M (weight or measure). One revenue ton is 1 CBM or 1,000 kg, whichever is greater. Most carriers charge a minimum of 1 revenue ton."}},{"@type":"Question","name":"At what CBM does FCL become cheaper than LCL?","acceptedAnswer":{"@type":"Answer","text":"There is no fixed number. For a 20ft container it often lands somewhere between about 10 and 20 CBM, but it moves whenever rates move. That's why this calculator uses your own quotes."}},{"@type":"Question","name":"Why compare all-in costs instead of the ocean freight only?","acceptedAnswer":{"@type":"Answer","text":"LCL often has a low ocean rate but higher per-W/M local charges and fixed fees. Comparing only the ocean line can make LCL look cheaper than it is."}},{"@type":"Question","name":"Can I fill a 20ft container to 33 CBM?","acceptedAnswer":{"@type":"Answer","text":"33 CBM is the internal volume, but cartons rarely stack perfectly. This calculator plans for about 28 CBM in a 20ft, 58 CBM in a 40ft and 68 CBM in a 40ft high cube. Use the Container Loading Optimizer to check your exact cartons."}},{"@type":"Question","name":"How much longer does LCL take than FCL?","acceptedAnswer":{"@type":"Answer","text":"The sailing is the same, but LCL cargo has to wait to be consolidated at origin and unpacked at destination. That usually adds several days, more if the container waits for enough cargo or another shipper's goods are held by customs."}},{"@type":"Question","name":"Should I still choose FCL below the break-even volume?","acceptedAnswer":{"@type":"Answer","text":"Sometimes. If your cargo is fragile or high value, or it must arrive by a fixed date, paying a little more for your own sealed container can be worth it. The risk check in the calculator weighs this for you."}},{"@type":"Question","name":"Is this a quote?","acceptedAnswer":{"@type":"Answer","text":"No. It is a planning tool. Final costs depend on your forwarder, route, surcharges, customs and when you ship."}}]}</script>
+ <style>body { font-family: 'Inter', system-ui, sans-serif; } .calculator-card { box-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.15); } @media print { .calculator-card { box-shadow: none; } }</style>
+ <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+ <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-VKNZK0FBDK"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-VKNZK0FBDK');
+</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6891716252270365" crossorigin="anonymous"></script>
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+ <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+ <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'">
+ <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"></noscript>
+</head>
+<body class="bg-gray-50 text-gray-900 print:bg-white">
+<div class="max-w-6xl mx-auto px-4 py-8">
+ <div class="flex items-center justify-between mb-8 print:hidden">
+  <a href="../"><div class="text-3xl font-bold text-emerald-600">FreightNerd</div></a>
+  <div class="flex gap-4 text-sm font-medium"><a href="../tools" class="text-emerald-600 hover:text-emerald-700">All Tools</a><a href="../faq" class="text-gray-500 hover:text-emerald-700">FAQ</a></div>
+ </div>
+ <nav aria-label="Breadcrumb" class="mb-4 text-sm text-gray-500 print:hidden"><ol class="flex flex-wrap items-center gap-1.5"><li><a href="../" class="hover:text-emerald-700">Home</a></li><li aria-hidden="true">›</li><li><a href="../tools" class="hover:text-emerald-700">Tools</a></li><li aria-hidden="true">›</li><li aria-current="page" class="text-gray-700">FCL vs LCL Calculator</li></ol></nav>
+ <div class="mb-8 max-w-3xl">
+  <p class="text-sm font-semibold text-emerald-600 mb-2">FREE FREIGHT TOOL</p>
+  <h1 class="text-4xl md:text-5xl font-bold tracking-tight mb-4">FCL vs LCL Calculator</h1>
+  <p class="text-lg text-gray-600 print:hidden">Should you share a container or book your own? Enter your cargo and the quotes you got from your forwarder. We work out revenue tons, compare all-in costs, find your break-even volume and tell you which way we'd lean.</p>
+  <p class="text-sm text-gray-500 mt-3 print:hidden">Last reviewed: <time datetime="2026-12-08">8 December 2026</time> · <a href="#method" class="underline hover:text-emerald-700">How it works</a> · <a href="#break-even" class="underline hover:text-emerald-700">When FCL is cheaper</a></p>
+ </div>
+
+ <div id="fcl-lcl-app" data-mode="page"></div>
+ <noscript><p class="bg-amber-50 border border-amber-200 rounded-2xl p-4 text-amber-800">The calculator needs JavaScript. The method, formula and a worked example are explained below.</p></noscript>
+
+ <section id="video" class="mt-14 scroll-mt-6 bg-white rounded-3xl border border-gray-100 p-6 md:p-8 grid lg:grid-cols-5 gap-8 items-center print:hidden">
+  <div class="lg:col-span-3">
+   <button type="button" id="yt-lite" data-id="m3iIolF-yx0" aria-label="Play video: FCL vs LCL: When Shipping a Full Container Is Actually Cheaper" class="group relative block w-full aspect-video rounded-2xl overflow-hidden bg-gray-900">
+    <img src="https://i.ytimg.com/vi/m3iIolF-yx0/hqdefault.jpg" alt="" loading="lazy" width="480" height="360" class="absolute inset-0 w-full h-full object-cover opacity-90 group-hover:opacity-100 transition">
+    <span class="absolute inset-0 flex items-center justify-center"><span class="w-16 h-16 md:w-20 md:h-20 rounded-full bg-red-600 group-hover:bg-red-700 flex items-center justify-center text-white text-2xl md:text-3xl shadow-xl transition"><i aria-hidden="true" class="fas fa-play ml-1"></i></span></span>
+   </button>
+  </div>
+  <div class="lg:col-span-2">
+   <p class="text-sm font-semibold text-red-600 mb-2"><i aria-hidden="true" class="fab fa-youtube"></i> VIDEO EXPLAINER</p>
+   <h2 class="text-2xl md:text-3xl font-bold mb-3">FCL vs LCL: When Shipping a Full Container Is Actually Cheaper</h2>
+   <p class="text-gray-600 leading-relaxed">The method behind this calculator, step by step: how LCL is really billed, why you compare all-in quotes, where the break-even sits, and the risks that matter as much as price.</p>
+   <a href="https://www.youtube.com/@DailyLogistics" target="_blank" rel="noopener" class="inline-block mt-4 text-sm font-medium text-emerald-700 hover:text-emerald-800">More from Daily Logistics on YouTube ↗</a>
+  </div>
+ </section>
+
+ <section id="compare" class="mt-8 bg-white rounded-3xl border border-gray-100 p-6 md:p-8 print:hidden">
+  <h2 class="text-2xl md:text-3xl font-bold mb-2">FCL vs LCL at a glance</h2>
+  <p class="text-gray-600 mb-6">The main differences between booking a full container and sharing one.</p>
+  <div>
+   <table class="w-full text-sm text-left block md:table">
+    <caption class="sr-only">Comparison of FCL (full container load) and LCL (less than container load) ocean freight</caption>
+    <thead class="hidden md:table-header-group"><tr class="border-b border-gray-200"><th scope="col" class="py-3 pr-4 font-semibold text-gray-500 w-1/5"></th><th scope="col" class="py-3 pr-4 font-semibold text-emerald-700">FCL (full container load)</th><th scope="col" class="py-3 font-semibold text-sky-700">LCL (less than container load)</th></tr></thead>
+    <tbody class="block md:table-row-group divide-y divide-gray-100 text-gray-700">
+     <tr class="block md:table-row py-3 md:py-0"><th scope="row" class="block md:table-cell md:py-3 pr-4 font-semibold text-gray-900 mb-1 md:mb-0">What you book</th><td class="block md:table-cell py-1 md:py-3 pr-4 before:content-['FCL'] before:inline-block before:w-10 before:text-xs before:font-semibold before:text-emerald-700 md:before:content-none">A whole container: 20ft, 40ft or 40ft high cube</td><td class="block md:table-cell py-1 md:py-3 before:content-['LCL'] before:inline-block before:w-10 before:text-xs before:font-semibold before:text-sky-700 md:before:content-none">Space in a container shared with other shippers</td></tr>
+     <tr class="block md:table-row py-3 md:py-0"><th scope="row" class="block md:table-cell md:py-3 pr-4 font-semibold text-gray-900 mb-1 md:mb-0">How it's priced</th><td class="block md:table-cell py-1 md:py-3 pr-4 before:content-['FCL'] before:inline-block before:w-10 before:text-xs before:font-semibold before:text-emerald-700 md:before:content-none">A flat price per container, however full it is</td><td class="block md:table-cell py-1 md:py-3 before:content-['LCL'] before:inline-block before:w-10 before:text-xs before:font-semibold before:text-sky-700 md:before:content-none">Per revenue ton (W/M): 1 CBM or 1,000 kg, whichever is greater, usually with a 1 W/M minimum</td></tr>
+     <tr class="block md:table-row py-3 md:py-0"><th scope="row" class="block md:table-cell md:py-3 pr-4 font-semibold text-gray-900 mb-1 md:mb-0">Local charges</th><td class="block md:table-cell py-1 md:py-3 pr-4 before:content-['FCL'] before:inline-block before:w-10 before:text-xs before:font-semibold before:text-emerald-700 md:before:content-none">Terminal handling (THC) and documents per container</td><td class="block md:table-cell py-1 md:py-3 before:content-['LCL'] before:inline-block before:w-10 before:text-xs before:font-semibold before:text-sky-700 md:before:content-none">Warehouse (CFS) handling per W/M, plus fixed fees per shipment</td></tr>
+     <tr class="block md:table-row py-3 md:py-0"><th scope="row" class="block md:table-cell md:py-3 pr-4 font-semibold text-gray-900 mb-1 md:mb-0">Transit time</th><td class="block md:table-cell py-1 md:py-3 pr-4 before:content-['FCL'] before:inline-block before:w-10 before:text-xs before:font-semibold before:text-emerald-700 md:before:content-none">Port to port. The box sails on the first vessel you book</td><td class="block md:table-cell py-1 md:py-3 before:content-['LCL'] before:inline-block before:w-10 before:text-xs before:font-semibold before:text-sky-700 md:before:content-none">Usually several days longer: cargo waits to be consolidated at origin and unpacked at destination</td></tr>
+     <tr class="block md:table-row py-3 md:py-0"><th scope="row" class="block md:table-cell md:py-3 pr-4 font-semibold text-gray-900 mb-1 md:mb-0">Handling</th><td class="block md:table-cell py-1 md:py-3 pr-4 before:content-['FCL'] before:inline-block before:w-10 before:text-xs before:font-semibold before:text-emerald-700 md:before:content-none">Sealed at loading, opened at destination</td><td class="block md:table-cell py-1 md:py-3 before:content-['LCL'] before:inline-block before:w-10 before:text-xs before:font-semibold before:text-sky-700 md:before:content-none">Moved in and out of warehouses at both ends</td></tr>
+     <tr class="block md:table-row py-3 md:py-0"><th scope="row" class="block md:table-cell md:py-3 pr-4 font-semibold text-gray-900 mb-1 md:mb-0">Delay risk</th><td class="block md:table-cell py-1 md:py-3 pr-4 before:content-['FCL'] before:inline-block before:w-10 before:text-xs before:font-semibold before:text-emerald-700 md:before:content-none">Only your own cargo and paperwork</td><td class="block md:table-cell py-1 md:py-3 before:content-['LCL'] before:inline-block before:w-10 before:text-xs before:font-semibold before:text-sky-700 md:before:content-none">A customs hold on another shipper's goods can delay the whole container</td></tr>
+     <tr class="block md:table-row py-3 md:py-0"><th scope="row" class="block md:table-cell md:py-3 pr-4 font-semibold text-gray-900 mb-1 md:mb-0">At destination</th><td class="block md:table-cell py-1 md:py-3 pr-4 before:content-['FCL'] before:inline-block before:w-10 before:text-xs before:font-semibold before:text-emerald-700 md:before:content-none">Unload within the free days, or pay demurrage and detention</td><td class="block md:table-cell py-1 md:py-3 before:content-['LCL'] before:inline-block before:w-10 before:text-xs before:font-semibold before:text-sky-700 md:before:content-none">Collect your cargo from the CFS warehouse</td></tr>
+     <tr class="block md:table-row py-3 md:py-0"><th scope="row" class="block md:table-cell md:py-3 pr-4 font-semibold text-gray-900 mb-1 md:mb-0">Usually best for</th><td class="block md:table-cell py-1 md:py-3 pr-4 before:content-['FCL'] before:inline-block before:w-10 before:text-xs before:font-semibold before:text-emerald-700 md:before:content-none">Volumes above break-even, fragile or high-value cargo, fixed deadlines</td><td class="block md:table-cell py-1 md:py-3 before:content-['LCL'] before:inline-block before:w-10 before:text-xs before:font-semibold before:text-sky-700 md:before:content-none">Small or irregular shipments below break-even</td></tr>
+    </tbody>
+   </table>
+  </div>
+ </section>
+
+ <section id="break-even" class="mt-8 bg-white rounded-3xl border border-gray-100 p-6 md:p-8 print:hidden">
+  <h2 class="text-2xl md:text-3xl font-bold mb-3">When is FCL cheaper than LCL?</h2>
+  <p class="text-gray-700 leading-relaxed max-w-3xl">FCL is cheaper once your all-in LCL cost is higher than the all-in price of one container. To find that point, subtract the LCL fixed fees from the FCL all-in price, then divide by the LCL all-in rate per W/M (ocean rate plus local charges). For a 20ft container this often lands somewhere between about 10 and 20 CBM, but it moves every time rates move.</p>
+  <div class="mt-5 bg-emerald-50 border border-emerald-100 rounded-2xl p-4 md:p-5 max-w-3xl">
+   <p class="text-sm font-semibold text-emerald-800 mb-1">Break-even formula</p>
+   <p class="font-semibold text-emerald-700">Break-even CBM = (FCL all-in − LCL fixed fees) ÷ (LCL ocean rate + LCL local charges per W/M)</p>
+   <p class="text-sm text-gray-600 mt-2">If your cargo weighs more than 1,000 kg per CBM, LCL charges by weight, so divide the result by your tonnes per CBM.</p>
+  </div>
+
+  <h3 class="text-xl font-bold mt-8 mb-2">Worked example: 9.6 CBM to a 20ft container</h3>
+  <p class="text-gray-600 mb-4 max-w-3xl">120 cartons of 50 × 40 × 40 cm (9.6 CBM) weighing 1,800 kg. Volume is greater than 1.8 tonnes, so LCL charges 9.6 W/M. These are the calculator's example rates, which are illustrative only.</p>
+  <div class="overflow-x-auto -mx-2 px-2">
+   <table class="w-full text-sm text-left max-w-3xl">
+    <caption class="sr-only">Worked example of LCL and FCL all-in cost for 9.6 CBM</caption>
+    <thead><tr class="border-b border-gray-200"><th scope="col" class="py-2 pr-4 font-semibold text-gray-500">Cost line</th><th scope="col" class="py-2 pr-4 font-semibold text-sky-700">LCL</th><th scope="col" class="py-2 font-semibold text-emerald-700">FCL 20ft</th></tr></thead>
+    <tbody class="divide-y divide-gray-100 text-gray-700">
+     <tr><th scope="row" class="py-2 pr-4 font-medium">Ocean freight</th><td class="py-2 pr-4">9.6 × $65 = $624</td><td class="py-2">$1,450</td></tr>
+     <tr><th scope="row" class="py-2 pr-4 font-medium">Local charges</th><td class="py-2 pr-4">9.6 × $45 = $432</td><td class="py-2">$520</td></tr>
+     <tr><th scope="row" class="py-2 pr-4 font-medium">Fixed fees</th><td class="py-2 pr-4">$180</td><td class="py-2">Included above</td></tr>
+     <tr class="font-semibold text-gray-900"><th scope="row" class="py-2 pr-4">All-in</th><td class="py-2 pr-4">$1,236</td><td class="py-2">$1,970</td></tr>
+    </tbody>
+   </table>
+  </div>
+  <p class="text-gray-700 mt-4 max-w-3xl">Break-even = ($1,970 − $180) ÷ ($65 + $45) = <strong>16.3 CBM</strong>. At 9.6 CBM, LCL saves $734. Above about 16 CBM, the 20ft container becomes the cheaper option, even though it would only be just over half full.</p>
+  <p class="text-gray-700 mt-3 max-w-3xl"><strong>Heavy cargo changes the answer.</strong> 2 CBM of steel parts weighing 3,500 kg is charged as 3.5 W/M, so the same LCL rates cost $565 instead of $400. Dense cargo reaches the FCL break-even at a much smaller volume.</p>
+ </section>
+
+ <section class="mt-8 grid lg:grid-cols-3 gap-6 print:hidden">
+  <div class="bg-white rounded-3xl border border-gray-100 p-6 lg:col-span-2"><h2 class="text-2xl font-bold mb-3">How to use this calculator</h2>
+   <ol class="list-decimal pl-5 space-y-2 text-gray-600 leading-relaxed">
+    <li><strong>Enter your cargo.</strong> Use carton dimensions and quantity, or type your total CBM. Add the total gross weight, because heavy cargo is charged by weight in LCL.</li>
+    <li><strong>Get two quotes for the same shipment</strong>: one LCL, one FCL. Ask for all-in prices, door or port, the same at both ends. Split the LCL quote into the rate per W/M, the per-W/M local charges and the fixed fees.</li>
+    <li><strong>Replace the example rates</strong> with your numbers. Rates change every week, so the examples are only there to show how the maths works.</li>
+    <li><strong>Answer the risk check.</strong> The cheapest option is not always the right one for fragile cargo or a hard deadline.</li>
+   </ol>
+  </div>
+  <div class="bg-emerald-50 rounded-3xl border border-emerald-100 p-6"><h2 class="text-xl font-bold mb-3">The LCL formula</h2>
+   <p class="text-gray-700 mb-3">Revenue ton (W/M):</p>
+   <div class="bg-white rounded-2xl p-4 font-semibold text-emerald-700 text-sm">greater of CBM or tonnes, minimum 1</div>
+   <p class="text-gray-700 mt-4 mb-3">LCL all-in:</p>
+   <div class="bg-white rounded-2xl p-4 font-semibold text-emerald-700 text-sm">W/M × (ocean rate + local charges) + fixed fees</div>
+   <p class="text-gray-600 text-sm mt-4">Example: 2 CBM of steel parts weighing 3,500 kg is charged as 3.5 W/M, not 2.</p>
+  </div>
+ </section>
+
+ <section class="mt-8 bg-white rounded-3xl border border-gray-100 p-8 print:hidden"><h2 class="text-2xl font-bold mb-4">FCL or LCL: what else matters</h2>
+  <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-4 text-sm text-gray-600">
+   <div class="bg-gray-50 rounded-2xl p-4"><h3 class="font-semibold text-gray-900 mb-1">Transit time</h3><p>LCL waits for consolidation at origin and deconsolidation at destination. Plan for extra days on top of the sailing time.</p></div>
+   <div class="bg-gray-50 rounded-2xl p-4"><h3 class="font-semibold text-gray-900 mb-1">Handling</h3><p>LCL cartons are moved in and out of warehouses at both ends. Fragile goods need stronger packing, or FCL.</p></div>
+   <div class="bg-gray-50 rounded-2xl p-4"><h3 class="font-semibold text-gray-900 mb-1">Shared risk</h3><p>If customs holds one shipper's goods in an LCL container, everyone's cargo in that box can be delayed.</p></div>
+   <div class="bg-gray-50 rounded-2xl p-4"><h3 class="font-semibold text-gray-900 mb-1">Unloading</h3><p>FCL means emptying a whole container within the free days. Without a dock or crew, demurrage and detention can add up.</p></div>
+  </div>
+ </section>
+
+ <section id="glossary" class="mt-8 bg-white rounded-3xl border border-gray-100 p-6 md:p-8 print:hidden">
+  <h2 class="text-2xl font-bold mb-5">FCL and LCL terms explained</h2>
+  <dl class="grid md:grid-cols-2 gap-x-8 gap-y-4 text-sm">
+   <div><dt class="font-semibold text-gray-900">FCL (full container load)</dt><dd class="text-gray-600">You book and pay for a whole container, whether it is full or not.</dd></div>
+   <div><dt class="font-semibold text-gray-900">LCL (less than container load)</dt><dd class="text-gray-600">Your cargo shares a container with other shippers. You pay for the space or weight you use.</dd></div>
+   <div><dt class="font-semibold text-gray-900">CBM (cubic metre)</dt><dd class="text-gray-600">Cargo volume: length × width × height in metres. Work it out with the <a href="../tools/cbm-calculator" class="text-emerald-700 underline">CBM Calculator</a>.</dd></div>
+   <div><dt class="font-semibold text-gray-900">Revenue ton (W/M)</dt><dd class="text-gray-600">The LCL billing unit: 1 CBM or 1,000 kg, whichever is greater. W/M stands for "weight or measure".</dd></div>
+   <div><dt class="font-semibold text-gray-900">CFS (container freight station)</dt><dd class="text-gray-600">The warehouse where LCL cargo is packed into, or unpacked from, a shared container.</dd></div>
+   <div><dt class="font-semibold text-gray-900">Consolidation and deconsolidation</dt><dd class="text-gray-600">Combining several shippers' cargo into one container at origin, then separating it again at destination.</dd></div>
+   <div><dt class="font-semibold text-gray-900">THC (terminal handling charge)</dt><dd class="text-gray-600">The port's charge for moving a container through the terminal, charged at origin and destination.</dd></div>
+   <div><dt class="font-semibold text-gray-900">Demurrage and detention</dt><dd class="text-gray-600">Daily charges once the free days run out: demurrage while the container waits at the port, detention while you keep it outside.</dd></div>
+   <div><dt class="font-semibold text-gray-900">All-in rate</dt><dd class="text-gray-600">Ocean freight plus every local charge and fee, so two quotes can be compared fairly.</dd></div>
+   <div><dt class="font-semibold text-gray-900">Break-even volume</dt><dd class="text-gray-600">The cargo volume at which LCL and FCL cost the same. Above it, FCL is cheaper.</dd></div>
+  </dl>
+ </section>
+
+ <section class="mt-8 bg-white rounded-3xl border border-gray-100 p-8 print:hidden"><h2 class="text-2xl font-bold mb-5">FCL vs LCL Calculator FAQ</h2><div class="space-y-5">
+  <div><h3 class="font-semibold text-gray-900">What is the difference between FCL and LCL?</h3><p class="text-gray-600">FCL (full container load) means you book a whole container. LCL (less than container load) means your cargo shares a container with other shippers, and you pay only for the space or weight you use.</p></div>
+  <div><h3 class="font-semibold text-gray-900">How is LCL freight charged?</h3><p class="text-gray-600">Per revenue ton, also called W/M (weight or measure). One revenue ton is 1 CBM or 1,000 kg, whichever is greater. Most carriers charge a minimum of 1 revenue ton.</p></div>
+  <div><h3 class="font-semibold text-gray-900">At what CBM does FCL become cheaper than LCL?</h3><p class="text-gray-600">There is no fixed number. For a 20ft container it often lands somewhere between about 10 and 20 CBM, but it moves whenever rates move. That's why this calculator uses your own quotes.</p></div>
+  <div><h3 class="font-semibold text-gray-900">Why compare all-in costs instead of the ocean freight only?</h3><p class="text-gray-600">LCL often has a low ocean rate but higher per-W/M local charges and fixed fees. Comparing only the ocean line can make LCL look cheaper than it is.</p></div>
+  <div><h3 class="font-semibold text-gray-900">Can I fill a 20ft container to 33 CBM?</h3><p class="text-gray-600">33 CBM is the internal volume, but cartons rarely stack perfectly. This calculator plans for about 28 CBM in a 20ft, 58 CBM in a 40ft and 68 CBM in a 40ft high cube. Use the <a href="../tools/container-loading-optimizer" class="text-emerald-700 underline">Container Loading Optimizer</a> to check your exact cartons.</p></div>
+  <div><h3 class="font-semibold text-gray-900">How much longer does LCL take than FCL?</h3><p class="text-gray-600">The sailing is the same, but LCL cargo has to wait to be consolidated at origin and unpacked at destination. That usually adds several days, more if the container waits for enough cargo or another shipper's goods are held by customs.</p></div>
+  <div><h3 class="font-semibold text-gray-900">Should I still choose FCL below the break-even volume?</h3><p class="text-gray-600">Sometimes. If your cargo is fragile or high value, or it must arrive by a fixed date, paying a little more for your own sealed container can be worth it. The risk check in the calculator weighs this for you.</p></div>
+  <div><h3 class="font-semibold text-gray-900">Is this a quote?</h3><p class="text-gray-600">No. It is a planning tool. Final costs depend on your forwarder, route, surcharges, customs and when you ship.</p></div>
+ </div></section>
+
+ <section id="method" class="mt-8 bg-white rounded-3xl border border-gray-100 p-6 md:p-8 print:hidden">
+  <h2 class="text-2xl font-bold mb-4">How this calculator works</h2>
+  <ul class="space-y-3 text-gray-600 leading-relaxed list-disc pl-5">
+   <li><strong class="text-gray-900">LCL cost</strong> = chargeable W/M × (ocean rate + local charges per W/M) + fixed fees. Chargeable W/M is the greatest of your CBM, your weight in tonnes, and the minimum charge.</li>
+   <li><strong class="text-gray-900">FCL cost</strong> = containers needed × (ocean freight + local charges per container). Containers needed is checked against both volume and weight.</li>
+   <li><strong class="text-gray-900">Container planning loads</strong>: about 28 CBM or 21,000 kg for a 20ft, 58 CBM or 26,000 kg for a 40ft, and 68 CBM or 26,000 kg for a 40ft high cube. These sit below the internal volumes (about 33, 67 and 76 CBM) because cartons rarely stack perfectly, and the weight limits are conservative because road rules vary by country.</li>
+   <li><strong class="text-gray-900">Break-even and chart</strong> keep your cargo's density the same and scale the volume up or down, so heavy cargo is handled correctly.</li>
+   <li><strong class="text-gray-900">Our lean</strong> starts with the cheaper all-in option, then your risk answers can turn it into a close call or add precautions.</li>
+   <li><strong class="text-gray-900">Privacy</strong>: everything runs in your browser. Your cargo details and quotes are not sent anywhere.</li>
+  </ul>
+  <p class="text-sm text-gray-500 mt-4">Built by FreightNerd, the free tools site behind the <a href="https://www.youtube.com/@DailyLogistics" target="_blank" rel="noopener" class="underline hover:text-emerald-700">Daily Logistics</a> YouTube channel. Last reviewed <time datetime="2026-12-08">8 December 2026</time>.</p>
+ </section>
+
+ <section class="mt-8 flex flex-wrap gap-3 print:hidden"><a href="../tools/cbm-calculator" class="bg-white border rounded-2xl px-5 py-3 text-sm font-medium hover:bg-emerald-50">Try CBM Calculator</a><a href="../tools/container-loading-optimizer" class="bg-white border rounded-2xl px-5 py-3 text-sm font-medium hover:bg-emerald-50">Try Container Loading Optimizer</a><a href="../tools/landed-cost-estimator" class="bg-white border rounded-2xl px-5 py-3 text-sm font-medium hover:bg-emerald-50">Try Landed Cost Estimator</a><a href="../tools/transit-time-mode-comparator" class="bg-white border rounded-2xl px-5 py-3 text-sm font-medium hover:bg-emerald-50">Try Transit Time Comparator</a></section>
+ <p class="hidden print:block mt-8 text-xs text-gray-500">Generated with the free FCL vs LCL Calculator at freightnerd.com/tools/fcl-vs-lcl-calculator</p>
+</div>
+<script src="../assets/fcl-lcl.js"></script>
+<script>
+// Click-to-play YouTube: loads nothing from YouTube until the visitor presses play.
+document.getElementById('yt-lite').addEventListener('click', function () {
+  var f = document.createElement('iframe');
+  f.src = 'https://www.youtube-nocookie.com/embed/' + this.dataset.id + '?autoplay=1&rel=0';
+  f.title = 'FCL vs LCL: When Shipping a Full Container Is Actually Cheaper';
+  f.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+  f.allowFullscreen = true;
+  f.className = 'w-full aspect-video rounded-2xl';
+  this.replaceWith(f);
+  if (typeof gtag === 'function') gtag('event', 'fcl_lcl_video_play', { tool: 'fcl_vs_lcl' });
+});
+</script>
+<!-- site-footer -->
+<footer class="bg-gray-900 text-gray-400 text-sm mt-16 print:hidden"><div class="max-w-6xl mx-auto px-4 py-12"><div class="grid grid-cols-2 md:grid-cols-4 gap-8"><div><h2 class="text-sm font-semibold text-white mb-3">Import, Ocean &amp; Air</h2><ul class="space-y-2"><li><a href="/tools/cbm-calculator" class="hover:text-white transition">CBM Calculator</a></li><li><a href="/tools/dim-weight-calculator" class="hover:text-white transition">DIM Weight Calculator</a></li><li><a href="/tools/pallet-calculator" class="hover:text-white transition">Pallet Calculator</a></li><li><a href="/tools/fcl-vs-lcl-calculator" class="hover:text-white transition">FCL vs LCL Calculator</a></li><li><a href="/tools/container-loading-optimizer" class="hover:text-white transition">Container Loading Optimizer</a></li><li><a href="/tools/packing-list-generator" class="hover:text-white transition">Packing List Generator</a></li><li><a href="/tools/landed-cost-estimator" class="hover:text-white transition">Landed Cost Estimator</a></li><li><a href="/tools/hs-code-duty-estimator" class="hover:text-white transition">HS Code Planning Helper</a></li><li><a href="/tools/transit-time-mode-comparator" class="hover:text-white transition">Transit Time Comparator</a></li></ul></div><div><h2 class="text-sm font-semibold text-white mb-3">US Trucking &amp; LTL</h2><ul class="space-y-2"><li><a href="/tools/freight-class-density-calculator" class="hover:text-white transition">Freight Class &amp; Density</a></li><li><a href="/tools/rate-per-mile-calculator" class="hover:text-white transition">Rate Per Mile Calculator</a></li><li><a href="/tools/freight-profit-calculator" class="hover:text-white transition">Freight Profit Calculator</a></li><li><a href="/tools/fuel-surcharge-calculator" class="hover:text-white transition">Fuel Surcharge Calculator</a></li><li><a href="/tools/accessorials-surcharge-estimator" class="hover:text-white transition">Accessorials Estimator</a></li></ul></div><div><h2 class="text-sm font-semibold text-white mb-3">Utilities</h2><ul class="space-y-2"><li><a href="/tools/carbon-emissions-calculator" class="hover:text-white transition">Carbon Emissions Calculator</a></li><li><a href="/tools/unit-converter" class="hover:text-white transition">Unit Converter</a></li><li><a href="/tools/notepad" class="hover:text-white transition">Notepad</a></li><li><a href="/tools/cold-email-generator" class="hover:text-white transition">Cold Email Generator</a></li></ul></div><div><h2 class="text-sm font-semibold text-white mb-3">FreightNerd</h2><ul class="space-y-2"><li><a href="/tools" class="hover:text-white transition">All tools</a></li><li><a href="/freight-quote-workflow" class="hover:text-white transition">Quote workflow</a></li><li><a href="/faq" class="hover:text-white transition">FAQ</a></li><li><a href="/about" class="hover:text-white transition">About</a></li><li><a href="/contact" class="hover:text-white transition">Contact</a></li><li><a href="/privacy" class="hover:text-white transition">Privacy</a></li><li><a href="/disclaimer" class="hover:text-white transition">Disclaimer</a></li></ul></div></div><div class="border-t border-gray-800 mt-10 pt-6 flex flex-col md:flex-row gap-2 justify-between text-gray-500"><span>&copy; 2026 FreightNerd. Free browser-based freight planning tools.</span><span>Planning estimates only. Verify with your carrier or forwarder.</span></div></div></footer>
+</body>
+</html>
