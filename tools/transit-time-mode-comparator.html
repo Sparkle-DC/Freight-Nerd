@@ -3,11 +3,11 @@
 <head>
  <meta charset="UTF-8">
  <meta name="viewport" content="width=device-width, initial-scale=1.0">
- <meta name="description" content="Free Transit Time & Mode Comparator 2026 - Compare truck, ocean, air, and rail shipping times and rough costs. Instant decision tool for logistics pros.">
- <title>Transit Time & Mode Comparator | FreightNerd</title>
+ <meta name="description" content="Compare door-to-door transit time for ocean, air, truck and rail from a distance. Planning ranges in days, relative cost, and when each mode makes sense.">
+ <title>Transit Time Calculator: Ocean vs Air vs Truck vs Rail | FreightNerd</title>
  <link rel="canonical" href="https://freightnerd.com/tools/transit-time-mode-comparator">
- <meta property="og:title" content="Transit Time & Mode Comparator | FreightNerd">
- <meta property="og:description" content="Free Transit Time & Mode Comparator 2026 - Compare truck, ocean, air, and rail shipping times and rough costs. Instant decision tool for logistics pros.">
+ <meta property="og:title" content="Transit Time Calculator: Ocean vs Air vs Truck vs Rail | FreightNerd">
+ <meta property="og:description" content="Compare door-to-door transit time for ocean, air, truck and rail from a distance. Planning ranges in days, relative cost, and when each mode makes sense.">
  <meta property="og:url" content="https://freightnerd.com/tools/transit-time-mode-comparator">
  <meta property="og:type" content="website">
  <meta property="og:image" content="https://freightnerd.com/assets/og/freightnerd.jpg">
@@ -17,14 +17,13 @@
  <meta property="og:site_name" content="FreightNerd">
  <meta name="twitter:card" content="summary_large_image">
  <meta name="twitter:image" content="https://freightnerd.com/assets/og/freightnerd.jpg">
- <meta name="twitter:title" content="Transit Time & Mode Comparator | FreightNerd">
- <meta name="twitter:description" content="Free Transit Time & Mode Comparator 2026 - Compare truck, ocean, air, and rail shipping times and rough costs. Instant decision tool for logistics pros.">
+ <meta name="twitter:title" content="Transit Time Calculator: Ocean vs Air vs Truck vs Rail | FreightNerd">
+ <meta name="twitter:description" content="Compare door-to-door transit time for ocean, air, truck and rail from a distance. Planning ranges in days, relative cost, and when each mode makes sense.">
  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Transit Time & Mode Comparator","description":"Free Transit Time & Mode Comparator 2026 - Compare truck, ocean, air, and rail shipping times and rough costs. Instant decision tool for logistics pros.","url":"https://freightnerd.com/tools/transit-time-mode-comparator","applicationCategory":"BusinessApplication","operatingSystem":"All"}</script>
 
  
  <link rel="stylesheet" href="../assets/style.css">
- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" media="print" onload="this.media='all'">
- <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer"></noscript>
+ <noscript></noscript>
  <style>
  body { font-family: 'Inter', system-ui, sans-serif; }
  .calculator-card { box-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.15); }
@@ -41,19 +40,18 @@
 </script>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6891716252270365" crossorigin="anonymous"></script>
  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://freightnerd.com/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://freightnerd.com/tools"},{"@type":"ListItem","position":3,"name":"Transit Time Comparator","item":"https://freightnerd.com/tools/transit-time-mode-comparator"}]}</script>
- <link rel="preconnect" href="https://fonts.googleapis.com">
- <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
- <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" media="print" onload="this.media='all'">
- <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap"></noscript>
+ <noscript></noscript>
+ <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How long does ocean freight take?", "acceptedAnswer": {"@type": "Answer", "text": "Port to port, often 2–5 weeks depending on the lane. Door to door, add pickup, export and import customs, and delivery: commonly 4–7 weeks on long routes."}}, {"@type": "Question", "name": "How long does air freight take?", "acceptedAnswer": {"@type": "Answer", "text": "Usually 2–7 days door to door. Express services can be 1–3 days; consolidated air freight that waits for space is at the slower end."}}, {"@type": "Question", "name": "How far can a truck go in a day?", "acceptedAnswer": {"@type": "Answer", "text": "Roughly 400–550 miles (650–900 km) for a single driver working legal hours. Team drivers can cover close to double."}}, {"@type": "Question", "name": "Is rail cheaper than truck?", "acceptedAnswer": {"@type": "Answer", "text": "On long overland lanes, often yes, because one train moves many containers. It is slower and needs a truck at each end, so it suits freight that is not urgent."}}, {"@type": "Question", "name": "Why does this tool show a range instead of one number?", "acceptedAnswer": {"@type": "Answer", "text": "Real transit time depends on the carrier, routing, customs and season. A range is more honest for planning. Ask your forwarder for the scheduled time on your lane."}}]}</script>
 </head>
 <body class="bg-gray-50">
 
  <div class="max-w-6xl mx-auto px-4 py-8">
  <!-- Header -->
  <div class="flex items-center justify-between mb-8">
- <div class="flex items-center gap-3">
- <div class="text-3xl font-bold text-emerald-600">FreightNerd</div>
- </div>
+ <a href="../" class="flex items-center gap-3">
+ <span class="flex items-center gap-2"><span class="w-10 h-10 bg-gradient-to-br from-emerald-500 to-teal-600 rounded-2xl flex items-center justify-center text-white font-bold text-lg shadow-sm">FN</span><span class="text-xl md:text-2xl font-bold text-gray-900 tracking-tight">FreightNerd</span></span>
+ </a>
  <a href="../tools" class="text-emerald-600 hover:text-emerald-700 font-medium flex items-center gap-2">
  <i aria-hidden="true" class="fas fa-th-large"></i> All Tools
  </a>
@@ -68,25 +66,35 @@
  <i aria-hidden="true" class="fas fa-route text-4xl text-emerald-600"></i>
  <div>
  <h1 class="text-3xl font-semibold text-gray-900">Transit Time & Mode Comparator</h1>
- <p class="text-gray-600">Truck • Ocean • Air • Rail • 2026 Estimates</p>
+ <p class="text-gray-600">Door-to-door estimates for truck, rail, ocean and air</p>
  </div>
  </div>
 
  <div class="space-y-8">
- <!-- Distance -->
+ <!-- Route + distance -->
  <div>
- <label class="block text-sm font-medium text-gray-600 mb-1">Distance (miles)</label>
- <input id="distance" type="number" value="8500" class="w-full px-4 py-3 border border-gray-200 rounded-2xl focus:outline-none focus:border-emerald-500 text-lg">
+ <label for="route" class="block text-sm font-medium text-gray-600 mb-1">Route type</label>
+ <select id="route" class="w-full px-4 py-3 border border-gray-200 rounded-2xl focus:outline-none focus:border-emerald-500 text-lg"><option value="overseas" selected>Overseas (crosses the sea)</option><option value="overland">Overland (no sea crossing)</option></select>
+ </div>
+ <div class="grid grid-cols-3 gap-4">
+ <div class="col-span-2">
+ <label for="distance" class="block text-sm font-medium text-gray-600 mb-1">Distance</label>
+ <input id="distance" type="number" min="0" value="8500" class="w-full px-4 py-3 border border-gray-200 rounded-2xl focus:outline-none focus:border-emerald-500 text-lg">
+ </div>
+ <div>
+ <label for="unit" class="block text-sm font-medium text-gray-600 mb-1">Unit</label>
+ <select id="unit" class="w-full px-4 py-3 border border-gray-200 rounded-2xl focus:outline-none focus:border-emerald-500 text-lg"><option value="mi" selected>miles</option><option value="km">km</option></select>
+ </div>
  </div>
 
  <!-- Origin / Destination (optional, for realism) -->
  <div class="grid grid-cols-2 gap-6">
  <div>
- <label class="block text-sm font-medium text-gray-600 mb-1">From (Origin)</label>
+ <label for="origin" class="block text-sm font-medium text-gray-600 mb-1">From (optional)</label>
  <input id="origin" type="text" value="Colombo, Sri Lanka" class="w-full px-4 py-3 border border-gray-200 rounded-2xl focus:outline-none focus:border-emerald-500 text-lg">
  </div>
  <div>
- <label class="block text-sm font-medium text-gray-600 mb-1">To (Destination)</label>
+ <label for="destination" class="block text-sm font-medium text-gray-600 mb-1">To (optional)</label>
  <input id="destination" type="text" value="Los Angeles, USA" class="w-full px-4 py-3 border border-gray-200 rounded-2xl focus:outline-none focus:border-emerald-500 text-lg">
  </div>
  </div>
@@ -109,95 +117,52 @@
  <!-- Mobile Results -->
  <div id="mobileResults" class="lg:hidden mt-8"></div>
 
- <!-- Quick Explanation -->
- <div class="mt-16 max-w-3xl mx-auto text-center">
- <h2 class="text-2xl font-semibold mb-4">How to Use This Tool</h2>
- <p class="text-gray-600 leading-relaxed">
- Enter the distance (or just a realistic long-haul example) and get instant 2026 estimates for transit time and relative cost.
- Great for deciding between speed (Air) and cost (Ocean).
- </p>
- <p class="text-gray-600 leading-relaxed mt-3">Going by ocean? Shared (LCL) containers usually add several days for consolidation. Use the <a href="../tools/fcl-vs-lcl-calculator" class="text-emerald-700 underline">FCL vs LCL Calculator</a> to see whether a full container is cheaper for your volume.</p>
- </div>
  </div>
 
  <script>
+ // Door-to-door planning ranges. See "How this tool estimates transit time" below the tool.
+ const MODES = {
+  truck: { name: 'Truck (FTL)', icon: '🚚', cost: '$$', costNote: 'moderate', days: mi => [Math.max(1, Math.ceil(mi / 550)), Math.ceil(mi / 400) + 1] },
+  rail:  { name: 'Rail (intermodal)', icon: '🚂', cost: '$', costNote: 'low', days: mi => [Math.ceil(mi / 700) + 3, Math.ceil(mi / 450) + 6] },
+  ocean: { name: 'Ocean (FCL)', icon: '🚢', cost: '$', costNote: 'lowest per kg', days: mi => [Math.ceil(mi / 450) + 10, Math.ceil(mi / 350) + 20] },
+  air:   { name: 'Air freight', icon: '✈️', cost: '$$$$', costNote: 'highest, often 5–15× ocean per kg', days: mi => [2, Math.ceil(mi / 5000) + 5] }
+ };
  function calculateTransit() {
- const distanceMiles = parseFloat(document.getElementById('distance').value) || 5000;
-
- const modes = [
- {
- name: "Truck (FTL)",
- timeDays: Math.round(distanceMiles / 500),
- costIndex: 1.8,
- icon: "🚚",
- color: "emerald"
- },
- {
- name: "Ocean (LCL/FCL)",
- timeDays: Math.round(distanceMiles / 450) + 18,
- costIndex: 1.0,
- icon: "🚢",
- color: "blue"
- },
- {
- name: "Air Freight",
- timeDays: Math.round(distanceMiles / 8000) + 2,
- costIndex: 4.5,
- icon: "✈️",
- color: "amber"
- },
- {
- name: "Rail (Intermodal)",
- timeDays: Math.round(distanceMiles / 600) + 5,
- costIndex: 1.3,
- icon: "🚂",
- color: "slate"
+  const raw = Math.max(0, parseFloat(document.getElementById('distance').value) || 0);
+  const unit = document.getElementById('unit').value;
+  const mi = unit === 'km' ? raw / 1.609344 : raw;
+  const route = document.getElementById('route').value;
+  const keys = route === 'overseas' ? ['ocean', 'air'] : ['truck', 'rail', 'air'];
+  const o = (document.getElementById('origin').value || '').trim(), d = (document.getElementById('destination').value || '').trim();
+  const rows = keys.map(k => { const m = MODES[k], [lo, hi] = m.days(mi); return `
+   <div class="flex items-center justify-between gap-4 bg-gray-50 rounded-2xl p-5">
+    <div class="flex items-center gap-4"><span class="text-3xl" aria-hidden="true">${m.icon}</span><div><div class="font-semibold text-gray-900">${m.name}</div><div class="text-sm text-gray-500">about ${lo}–${hi} days door to door</div></div></div>
+    <div class="text-right"><div class="text-xl font-bold text-gray-900">${m.cost}</div><div class="text-xs text-gray-500">${m.costNote}</div></div>
+   </div>`; }).join('');
+  const note = route === 'overseas'
+   ? 'Trucks and trains can\'t cross the sea, so only ocean and air are shown. Shared LCL containers usually add several days. Check whether a full container is cheaper with the <a href="../tools/fcl-vs-lcl-calculator" class="underline">FCL vs LCL Calculator</a>.'
+   : 'Ocean is hidden for overland routes. Rail is usually cheaper than truck on long lanes but slower and less flexible.';
+  const html = `${(o || d) ? `<p class="text-sm text-gray-500">${(o || '—').replace(/</g, '&lt;')} → ${(d || '—').replace(/</g, '&lt;')} · ${Math.round(mi).toLocaleString()} miles (${Math.round(mi * 1.609344).toLocaleString()} km)</p>` : ''}
+   <div class="space-y-3">${rows}</div>
+   <div class="text-sm text-gray-600 bg-amber-50 border border-amber-100 rounded-2xl p-4">${note} These are planning ranges, not schedules. Ask your carrier or forwarder for the actual routing.</div>`;
+  document.getElementById('resultContent').innerHTML = html;
+  document.getElementById('results').classList.remove('hidden');
+  document.getElementById('mobileResults').innerHTML = `<div class="calculator-card bg-white rounded-3xl p-6 border border-gray-100 space-y-6"><h2 class="text-2xl font-semibold">Mode Comparison</h2>${html}</div>`;
  }
- ];
-
- let rowsHTML = modes.map(mode => `
- <div class="flex items-center justify-between bg-gray-50 hover:bg-gray-100 p-5 rounded-2xl transition-all">
- <div class="flex items-center gap-4">
- <span class="text-3xl">${mode.icon}</span>
- <div>
- <div class="font-semibold text-lg">${mode.name}</div>
- <div class="text-sm text-gray-500">${mode.timeDays} days transit</div>
- </div>
- </div>
- <div class="text-right">
- <div class="text-3xl font-bold text-${mode.color}-600">$${Math.round(distanceMiles * mode.costIndex / 1000)}k</div>
- <div class="text-xs text-gray-500">approx. cost</div>
- </div>
- </div>
- `).join('');
-
- const resultHTML = `
- <div class="space-y-4">
- ${rowsHTML}
- </div>
-
- <div class="mt-8 text-sm bg-gray-50 rounded-2xl p-5">
- <strong>Pro Tip:</strong> Ocean is usually the cheapest for distances > 3000 miles, but Air can be 4–5x more expensive.
- Use these estimates for planning only — actual times depend on route, carrier, and season.
- </div>
- `;
-
- document.getElementById('resultContent').innerHTML = resultHTML;
- document.getElementById('results').classList.remove('hidden');
-
- document.getElementById('mobileResults').innerHTML = `
- <div class="calculator-card bg-white rounded-3xl p-8 border border-gray-100">
- ${resultHTML}
- </div>
- `;
- }
-
- document.querySelectorAll('input').forEach(el => {
- el.addEventListener('input', calculateTransit);
- });
-
+ document.querySelectorAll('input, select').forEach(el => { el.addEventListener('input', calculateTransit); el.addEventListener('change', calculateTransit); });
  window.onload = calculateTransit;
  </script>
+<!-- tool-guide -->
+<div class="max-w-6xl mx-auto px-4 pb-4">
+<section class="mt-8 bg-white rounded-3xl border border-gray-100 p-6 md:p-8 print:hidden"><h2 class="text-2xl md:text-3xl font-bold mb-3">Ocean, air, truck or rail: how long will it take?</h2><div class="space-y-3 text-gray-600 leading-relaxed"><p>Choosing a transport mode is a trade-off between <strong>speed and cost</strong>. Air is fastest and most expensive, ocean is slowest and cheapest per kilo, and truck and rail sit in between on overland routes.</p><p>Enter the distance and whether the route crosses the sea. The tool shows a <strong>door-to-door range in days</strong> for each mode that can actually run that route, plus a rough cost level, so you can see quickly which options are worth quoting.</p></div><p class="text-sm text-gray-500 mt-4">Last reviewed: <time datetime="2026-12-08">8 December 2026</time> · <a href="#how-it-works" class="underline hover:text-emerald-700">How it works</a> · <a href="#faq" class="underline hover:text-emerald-700">FAQ</a></p></section>
+<section class="mt-8 grid lg:grid-cols-3 gap-6 print:hidden"><div class="bg-white rounded-3xl border border-gray-100 p-6 md:p-8 lg:col-span-2"><h2 class="text-2xl font-bold mb-3">How to use it</h2><ol class="list-decimal list-inside space-y-2 text-gray-600"><li>Choose <em>Overseas</em> if there is sea between origin and destination, or <em>Overland</em> if there is not.</li><li>Enter the distance in miles or km. A rough figure is fine; for ocean use the sailing distance between ports.</li><li>Optionally add origin and destination so they appear on the result.</li><li>Compare the day ranges and cost levels, then get real quotes for the modes that fit.</li></ol></div><div class="bg-emerald-50 rounded-3xl border border-emerald-100 p-6"><h2 class="text-xl font-bold mb-3">Typical speed vs cost</h2><div class="text-gray-700 space-y-2 text-sm leading-relaxed"><p>✈️ <strong>Air:</strong> about 2–7 days, highest cost.</p><p>🚚 <strong>Truck:</strong> about 400–550 miles a day, moderate cost.</p><p>🚂 <strong>Rail:</strong> slower than truck, cheaper on long lanes.</p><p>🚢 <strong>Ocean:</strong> weeks door to door, lowest cost per kg.</p></div></div></section>
+<section class="mt-8 bg-white rounded-3xl border border-gray-100 p-6 md:p-8 print:hidden"><h2 class="text-2xl font-bold mb-3">Worked examples</h2><div class="space-y-3 text-gray-600 leading-relaxed"><p><strong>Colombo to Los Angeles (overseas, about 8,500 miles):</strong> ocean comes out at about 29–45 days door to door, and air at about 2–7 days. That gap is why urgent or high-value goods fly and bulk goods sail.</p><p><strong>Los Angeles to Chicago (overland, about 2,015 miles):</strong> truck is about 4–7 days, rail intermodal about 6–11 days and air about 2–6 days. Rail usually costs less than truck on a lane this long, if the extra days are acceptable.</p></div></section>
+<section class="mt-8 bg-white rounded-3xl border border-gray-100 p-6 md:p-8 print:hidden"><h2 class="text-2xl font-bold mb-3">What changes transit time in real life</h2><ul class="list-disc list-inside space-y-2 text-gray-600"><li><strong>Routing:</strong> direct sailings are faster than services that transship through a hub port.</li><li><strong>LCL consolidation:</strong> shared containers wait to be filled and unpacked, usually adding several days. See the <a href="/tools/fcl-vs-lcl-calculator" class="text-emerald-700 underline hover:text-emerald-800">FCL vs LCL Calculator</a>.</li><li><strong>Customs and documents:</strong> missing paperwork or an inspection can add days at either end.</li><li><strong>Season and congestion:</strong> peak season, holidays and port congestion stretch every mode.</li><li><strong>Driver hours:</strong> a single truck driver covers far less per day than a team.</li></ul></section>
+<section id="faq" class="mt-8 bg-white rounded-3xl border border-gray-100 p-6 md:p-8 print:hidden scroll-mt-6"><h2 class="text-2xl font-bold mb-5">Transit Time Comparator FAQ</h2><div class="space-y-5"><div><h3 class="font-semibold text-gray-900">How long does ocean freight take?</h3><p class="text-gray-600">Port to port, often 2–5 weeks depending on the lane. Door to door, add pickup, export and import customs, and delivery: commonly 4–7 weeks on long routes.</p></div><div><h3 class="font-semibold text-gray-900">How long does air freight take?</h3><p class="text-gray-600">Usually 2–7 days door to door. Express services can be 1–3 days; consolidated air freight that waits for space is at the slower end.</p></div><div><h3 class="font-semibold text-gray-900">How far can a truck go in a day?</h3><p class="text-gray-600">Roughly 400–550 miles (650–900 km) for a single driver working legal hours. Team drivers can cover close to double.</p></div><div><h3 class="font-semibold text-gray-900">Is rail cheaper than truck?</h3><p class="text-gray-600">On long overland lanes, often yes, because one train moves many containers. It is slower and needs a truck at each end, so it suits freight that is not urgent.</p></div><div><h3 class="font-semibold text-gray-900">Why does this tool show a range instead of one number?</h3><p class="text-gray-600">Real transit time depends on the carrier, routing, customs and season. A range is more honest for planning. Ask your forwarder for the scheduled time on your lane.</p></div></div></section>
+<section id="how-it-works" class="mt-8 bg-white rounded-3xl border border-gray-100 p-6 md:p-8 print:hidden scroll-mt-6"><h2 class="text-2xl font-bold mb-4">How this tool works</h2><ul class="list-disc list-inside space-y-2 text-gray-600"><li>Distances in km are converted to miles first (1 mile = 1.609344 km).</li><li><strong>Truck:</strong> distance ÷ 550 miles a day (fast) to distance ÷ 400 plus 1 day (slow).</li><li><strong>Rail intermodal:</strong> distance ÷ 700 plus 3 days to distance ÷ 450 plus 6 days, to cover the truck legs and terminal time.</li><li><strong>Ocean:</strong> sailing at about 350–450 miles a day plus 10–20 days for pickup, port time, customs and delivery.</li><li><strong>Air:</strong> 2 days up to distance ÷ 5,000 plus 5 days, covering express to consolidated services.</li><li>Cost levels ($ to $$$$) are relative guides, not prices. Ocean is shown only for overseas routes and truck and rail only for overland routes.</li></ul><p class="text-sm text-gray-500 mt-4">Runs entirely in your browser; nothing you type is sent anywhere. Built by FreightNerd, the free tools site behind the <a href="https://www.youtube.com/@DailyLogistics" target="_blank" rel="noopener" class="underline hover:text-emerald-700">Daily Logistics</a> YouTube channel. Spotted an error? <a href="/contact" class="underline hover:text-emerald-700">Tell us</a>. Last reviewed <time datetime="2026-12-08">8 December 2026</time>.</p></section>
+<section class="mt-8 print:hidden"><h2 class="text-lg font-semibold mb-3">Related tools</h2><div class="flex flex-wrap gap-3"><a href="/tools/fcl-vs-lcl-calculator" class="bg-white border rounded-2xl px-5 py-3 text-sm font-medium hover:bg-emerald-50">FCL vs LCL Calculator</a><a href="/tools/carbon-emissions-calculator" class="bg-white border rounded-2xl px-5 py-3 text-sm font-medium hover:bg-emerald-50">Carbon Emissions Calculator</a><a href="/tools/landed-cost-estimator" class="bg-white border rounded-2xl px-5 py-3 text-sm font-medium hover:bg-emerald-50">Landed Cost Estimator</a><a href="/tools/rate-per-mile-calculator" class="bg-white border rounded-2xl px-5 py-3 text-sm font-medium hover:bg-emerald-50">Rate Per Mile Calculator</a></div></section>
+</div>
+<!-- /tool-guide -->
 <!-- site-footer -->
 <footer class="bg-gray-900 text-gray-400 text-sm mt-16 print:hidden"><div class="max-w-6xl mx-auto px-4 py-12"><div class="grid grid-cols-2 md:grid-cols-4 gap-8"><div><h2 class="text-sm font-semibold text-white mb-3">Import, Ocean &amp; Air</h2><ul class="space-y-2"><li><a href="/tools/cbm-calculator" class="hover:text-white transition">CBM Calculator</a></li><li><a href="/tools/dim-weight-calculator" class="hover:text-white transition">DIM Weight Calculator</a></li><li><a href="/tools/pallet-calculator" class="hover:text-white transition">Pallet Calculator</a></li><li><a href="/tools/fcl-vs-lcl-calculator" class="hover:text-white transition">FCL vs LCL Calculator</a></li><li><a href="/tools/container-loading-optimizer" class="hover:text-white transition">Container Loading Optimizer</a></li><li><a href="/tools/packing-list-generator" class="hover:text-white transition">Packing List Generator</a></li><li><a href="/tools/landed-cost-estimator" class="hover:text-white transition">Landed Cost Estimator</a></li><li><a href="/tools/hs-code-duty-estimator" class="hover:text-white transition">HS Code Planning Helper</a></li><li><a href="/tools/transit-time-mode-comparator" class="hover:text-white transition">Transit Time Comparator</a></li></ul></div><div><h2 class="text-sm font-semibold text-white mb-3">US Trucking &amp; LTL</h2><ul class="space-y-2"><li><a href="/tools/freight-class-density-calculator" class="hover:text-white transition">Freight Class &amp; Density</a></li><li><a href="/tools/rate-per-mile-calculator" class="hover:text-white transition">Rate Per Mile Calculator</a></li><li><a href="/tools/freight-profit-calculator" class="hover:text-white transition">Freight Profit Calculator</a></li><li><a href="/tools/fuel-surcharge-calculator" class="hover:text-white transition">Fuel Surcharge Calculator</a></li><li><a href="/tools/accessorials-surcharge-estimator" class="hover:text-white transition">Accessorials Estimator</a></li></ul></div><div><h2 class="text-sm font-semibold text-white mb-3">Utilities</h2><ul class="space-y-2"><li><a href="/tools/carbon-emissions-calculator" class="hover:text-white transition">Carbon Emissions Calculator</a></li><li><a href="/tools/unit-converter" class="hover:text-white transition">Unit Converter</a></li><li><a href="/tools/notepad" class="hover:text-white transition">Notepad</a></li><li><a href="/tools/cold-email-generator" class="hover:text-white transition">Cold Email Generator</a></li></ul></div><div><h2 class="text-sm font-semibold text-white mb-3">FreightNerd</h2><ul class="space-y-2"><li><a href="/tools" class="hover:text-white transition">All tools</a></li><li><a href="/freight-quote-workflow" class="hover:text-white transition">Quote workflow</a></li><li><a href="/faq" class="hover:text-white transition">FAQ</a></li><li><a href="/about" class="hover:text-white transition">About</a></li><li><a href="/contact" class="hover:text-white transition">Contact</a></li><li><a href="/privacy" class="hover:text-white transition">Privacy</a></li><li><a href="/disclaimer" class="hover:text-white transition">Disclaimer</a></li></ul></div></div><div class="border-t border-gray-800 mt-10 pt-6 flex flex-col md:flex-row gap-2 justify-between text-gray-500"><span>&copy; 2026 FreightNerd. Free browser-based freight planning tools.</span><span>Planning estimates only. Verify with your carrier or forwarder.</span></div></div></footer>
 </body>

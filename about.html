@@ -22,8 +22,7 @@
 
  
  <link rel="stylesheet" href="./assets/style.css">
- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" media="print" onload="this.media='all'">
- <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer"></noscript>
+ <noscript></noscript>
  <style>
  * { -webkit-tap-highlight-color: transparent; }
  body { font-family: 'Inter', system-ui, -apple-system, sans-serif; overscroll-behavior: none; -webkit-font-smoothing: antialiased; }
@@ -62,10 +61,8 @@
   gtag('config', 'G-VKNZK0FBDK');
 </script>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6891716252270365" crossorigin="anonymous"></script>
- <link rel="preconnect" href="https://fonts.googleapis.com">
- <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
- <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&amp;display=swap" media="print" onload="this.media='all'">
- <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&amp;display=swap"></noscript>
+ <noscript></noscript>
+ <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 </head>
 <body class="bg-gray-50">
 
@@ -131,7 +128,7 @@
    <div class="fade-in">
     <h2 class="text-2xl md:text-3xl font-bold text-gray-900 mb-4">What We Built</h2>
     <p class="text-gray-600 leading-relaxed text-lg">
-     18 tools covering everything from CBM and freight class to landed cost, fuel surcharges, and transit time comparisons. Every tool runs client-side — your data never leaves your device.
+     18 tools covering everything from CBM and freight class to landed cost, fuel surcharges, and transit time comparisons. Every tool runs client-side, so the numbers you enter never leave your device.
     </p>
    </div>
    <div class="fade-in">
@@ -141,6 +138,28 @@
     </p>
    </div>
 
+   <div class="fade-in">
+    <h2 class="text-2xl md:text-3xl font-bold text-gray-900 mb-4">Who's Behind It</h2>
+    <p class="text-gray-600 leading-relaxed text-lg">
+     FreightNerd is made by the team behind <a href="https://dailylogistic.com" target="_blank" rel="noopener" class="text-emerald-700 underline hover:text-emerald-800">Daily Logistics</a> and the <a href="https://www.youtube.com/@DailyLogistics" target="_blank" rel="noopener" class="text-emerald-700 underline hover:text-emerald-800">Daily Logistics YouTube channel</a>, which explains shipping, freight costs and supply chain topics in plain language. The videos explain the ideas; FreightNerd gives you the calculators to put them to work.
+    </p>
+   </div>
+   <div class="fade-in">
+    <h2 class="text-2xl md:text-3xl font-bold text-gray-900 mb-4">How We Build and Check the Tools</h2>
+    <ul class="text-gray-600 leading-relaxed text-lg list-disc pl-6 space-y-2">
+     <li><strong>Standard methods only.</strong> Tools use the conventions the industry uses: exact unit definitions, CBM from length × width × height, LCL billed per revenue ton (W/M), dimensional weight divisors, NMFC density classes.</li>
+     <li><strong>Shown, not hidden.</strong> Tool pages explain the formula and assumptions behind the result, most with a worked example you can check by hand.</li>
+     <li><strong>Checked.</strong> Results are compared against hand-worked examples and edge cases such as minimum charges, weight limits and zero inputs.</li>
+     <li><strong>Reviewed.</strong> Pages carry a “Last reviewed” date. Default rates and examples are updated when the market moves.</li>
+     <li><strong>Honest about limits.</strong> Results are for planning. Real quotes, duties and transit times depend on your carrier, lane and the rules at the time, as our <a href="./disclaimer" class="text-emerald-700 underline hover:text-emerald-800">disclaimer</a> explains.</li>
+    </ul>
+   </div>
+   <div class="fade-in">
+    <h2 class="text-2xl md:text-3xl font-bold text-gray-900 mb-4">Found a Mistake?</h2>
+    <p class="text-gray-600 leading-relaxed text-lg">
+     Freight rules change and we'd rather hear about an error than leave it live. <a href="./contact" class="text-emerald-700 underline hover:text-emerald-800">Contact us</a> with the tool, your inputs and what you expected, and we'll check it.
+    </p>
+   </div>
    <!-- Stats -->
    <div class="grid grid-cols-2 md:grid-cols-4 gap-4 pt-8 fade-in">
     <div class="bg-emerald-50 rounded-3xl p-6 text-center">
