@@ -1,0 +1,3 @@
+# Only FreightNerd and Daily Logistics may embed the /embed/ pages in an iframe.
+/embed/*
+  Content-Security-Policy: frame-ancestors 'self' https://dailylogistic.com https://www.dailylogistic.com
